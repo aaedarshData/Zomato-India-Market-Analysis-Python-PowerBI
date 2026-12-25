@@ -21,7 +21,7 @@ An analysis of restaurants in India using Python (pandas) for data cleaning and 
 
 ## Dashboard
 ![All India view](Screenshot%2026-12-25%100849.png)
-![Indore view]()
+![Indore view](Screenshot%2026-12-25%100952.png)
 
 ## Files
 - `Zomato_Restaurent_analysis.ipynb`: data cleaning
