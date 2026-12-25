@@ -19,9 +19,7 @@ An analysis of restaurants in India using Python (pandas) for data cleaning and 
 - Average rating rises from 3.51 in price tier 1 to 3.92 in tier 4
 - 32% of restaurants offer delivery
 
-## Dashboard
-![All India view](Screenshot%2026-12-25%100849.png)
-![Indore view](Screenshot%2026-12-25%100952.png)
+
 
 ## Files
 - `Zomato_Restaurent_analysis.ipynb`: data cleaning
