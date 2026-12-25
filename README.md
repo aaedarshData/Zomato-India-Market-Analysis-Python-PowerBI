@@ -20,8 +20,8 @@ An analysis of restaurants in India using Python (pandas) for data cleaning and 
 - 32% of restaurants offer delivery
 
 ## Dashboard
-![All India view](Screenshot%202026-12-25%20094337.png)
-![Indore view](Screenshot%202026-12-25%20095504.png)
+![All India view](Screenshot%2026-12-25%100849.png)
+![Indore view]()
 
 ## Files
 - `Zomato_Restaurent_analysis.ipynb`: data cleaning
